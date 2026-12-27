@@ -1,0 +1,5 @@
+--add-modules
+org.testfx.junit5,org.testfx
+
+--add-reads
+es.aalcfert.pr32.carta=org.testfx.junit5,org.testfx

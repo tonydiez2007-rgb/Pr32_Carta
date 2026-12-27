@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+
+<fx:root prefHeight="180.0" prefWidth="120.0" type="StackPane" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+
+    <children>
+      <ImageView fx:id="imagenCarta" fitHeight="130.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true" visible="false" />
+        <Label fx:id="textoCarta" style="-fx-font-size: 32;" text="?" />
+    </children>
+
+</fx:root>
