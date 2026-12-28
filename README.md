@@ -23,8 +23,7 @@ También se puede importar y configurar desde Scene Builder.
 
 ## Instalación mediante Gradle
 
-1. Descargar el archivo `carta-component-1.0.0.jar`
-   desde el apartado Releases de GitHub.
+1. Descargar el archivo [carta-component-1.0.0.jar](https://github.com/tonydiez2007-rgb/Pr32_Carta/releases/download/v1.0.0/carta-component-1.0.0.jar).   desde el apartado Releases de GitHub.
 2. Crear una carpeta `libs` en la raíz del proyecto.
 3. Copiar el JAR dentro de dicha carpeta.
 4. Añadir la siguiente dependencia en `build.gradle.kts`:
